@@ -4,6 +4,8 @@
 
 스트리머를 위한 3D 돌림판과 뽑기판
 
+### [바로 써보기 →](https://zeratool22.github.io/dol-pan/)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-2340f5)](LICENSE)
 [![three.js r160](https://img.shields.io/badge/three.js-r160-15161a)](https://threejs.org)
 ![No build step](https://img.shields.io/badge/build-none-ff4b33)
@@ -18,16 +20,18 @@ dol-pan은 방송에서 바로 쓸 수 있는 추첨 도구입니다. 브라우�
 
 ## 빠른 시작
 
+**[zeratool22.github.io/dol-pan](https://zeratool22.github.io/dol-pan/)** 을 열고 <kbd>Space</kbd>를 누릅니다.
+
+직접 내려받아 실행할 수도 있습니다. 저장소를 받은 뒤 `index.html`을 브라우저로 엽니다.
+
 ```bash
 git clone https://github.com/zeratool22/dol-pan.git
 ```
 
-`index.html`을 브라우저로 열고 `Space`를 누릅니다.
-
 Git을 쓰지 않는다면 **Code → Download ZIP**으로 내려받을 수 있습니다.
 
 > [!NOTE]
-> three.js와 글꼴을 CDN에서 불러오므로 인터넷 연결이 필요합니다.
+> three.js와 글꼴을 CDN에서 불러오므로 인터넷 연결이 필요합니다. 판과 기록은 브라우저마다 따로 저장되며, 웹 버전과 내려받은 버전도 서로 공유하지 않습니다.
 
 ## 기능
 
