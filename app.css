@@ -201,3 +201,5 @@ kbd{font:700 13px var(--f);background:var(--sf);border-radius:7px;padding:3px 9p
 @media(max-width:860px){.go{margin-bottom:6px}}
 .sub{margin-bottom:14px}
 .show .err{display:none}
+.err{top:auto;bottom:184px;inset-inline:0 calc(var(--pw) + 12px);width:max-content;max-width:min(88%,420px);margin:0 auto;padding:12px 20px;border-radius:18px;background:var(--ink);color:var(--pn);font-weight:650;transform:none}
+.go:disabled{opacity:.45;cursor:default}
